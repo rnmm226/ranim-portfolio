@@ -1,0 +1,35 @@
+export default function Footer(){
+
+
+return (
+
+<footer
+
+className="
+border-t
+border-white/10
+
+py-8
+
+text-center
+
+text-gray-400
+
+"
+
+>
+
+
+<p>
+
+© {new Date().getFullYear()} Ranim Dridi.
+Built with Next.js & AI 🚀
+
+</p>
+
+
+</footer>
+
+)
+
+}
