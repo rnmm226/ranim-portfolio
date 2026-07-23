@@ -4,7 +4,7 @@ import { ThemeProvider }
 from "@/components/theme-provider";
 export const metadata = {
 
-  metadataBase: new URL("https://your-vercel-url.vercel.app"),
+  metadataBase: new URL("https://ranim-portfolio.vercel.app/"),
 title:
 "Ranim Dridi | Software Engineer",
 
